@@ -71,7 +71,7 @@ const SECCIONES = [
     titulo: "Modularidad, cohesión y acoplamiento",
     resumen: "La química interna del software.",
     bloques: [
-      { t: "p", x: "La modularidad es el atributo estructural del que dependen casi todos los demás. Se analiza con dos fuerzas: cohesión (qué tanto pertenecen juntas las partes de un módulo) y acoplamiento (qué tanto dependen los módulos entre sí). El ideal: alta cohesión, bajo acoplamiento." },
+      { t: "p", x: "La modularidad es el atributo estructural del que dependen casi todos los demás. Se analiza con dos forces: cohesión (qué tanto pertenecen juntas las partes de un módulo) y acoplamiento (qué tanto dependen los módulos entre sí). El ideal: alta cohesión, bajo acoplamiento." },
       { t: "lista", titulo: "Métricas útiles", items: [
         "Acoplamiento aferente (Ca): cuántos módulos dependen de mí. Alto Ca = soy crítico, romperme duele.",
         "Acoplamiento eferente (Ce): de cuántos módulos dependo yo. Alto Ce = soy frágil ante cambios ajenos.",
